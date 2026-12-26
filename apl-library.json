@@ -1,0 +1,20 @@
+{
+  "name": "gpu_cluster_monitor",
+  "package": "gpu-cluster-monitor",
+  "version": "1.0.0",
+  "title": "مكتبة gpu_cluster_monitor للغة APL",
+  "description": "مكتبة gpu_cluster_monitor للغة APL. كلمات عربية للغة APL تلف حزمة gpu_cluster_monitor.",
+  "entry": "gpu_cluster_monitor_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gpu-cluster-monitor"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gpu_cluster_monitor"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gpu_cluster_monitor"
+}
