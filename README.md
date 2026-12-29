@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة gpu_cluster_monitor للغة APL
 
 مكتبة gpu_cluster_monitor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gpu_cluster_monitor`.
